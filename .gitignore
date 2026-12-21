@@ -1,0 +1,31 @@
+# ---- Python ----
+# Virtual environment: rebuild it from requirements.txt, never commit it
+.venv/
+venv/
+# Compiled bytecode Python writes next to your scripts
+__pycache__/
+*.py[cod]
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Data and models (too big for Git; see data/README.md) ----
+data/*
+!data/README.md
+models/*
+!models/README.md
+*.pt
+*.onnx
+*.hef
+
+# ---- Editors and operating systems ----
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Secrets: never commit these ----
+.env
+*.key

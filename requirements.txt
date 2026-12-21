@@ -1,0 +1,9 @@
+# Phase 0 packages for the AI Candy-Sorting Robot (laptop side).
+# Install with:  python -m pip install -r requirements.txt
+# Target interpreter: Python 3.13 (matches Raspberry Pi OS Trixie).
+
+numpy>=2.2,<3              # arrays: every image is a NumPy array
+opencv-python>=4.10,<5     # camera, image processing, windows (4.x like the Pi)
+matplotlib>=3.10,<4        # plots and image display in notebooks
+jupyterlab>=4.5.7,<5       # browser notebooks (4.5.7 fixed a security bug)
+ipykernel>=6.29            # lets VS Code run notebooks with this venv

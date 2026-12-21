@@ -1,0 +1,17 @@
+# Store text files with LF line endings in the repository so the same files
+# work on the Windows laptop and on the Raspberry Pi (Linux).
+* text=auto eol=lf
+
+# Windows-only scripts keep CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files: never touch their bytes
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.pdf binary
+*.pt binary
+*.onnx binary
+*.hef binary

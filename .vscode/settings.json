@@ -1,0 +1,6 @@
+{
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": true,
+  "editor.rulers": [88],
+  "python.terminal.activateEnvironment": true
+}
